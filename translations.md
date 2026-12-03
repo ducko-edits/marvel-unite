@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Downloads
-permalink: /downloads/
+title: Translations
+permalink: /translations/
 ---
 
 # Translations
