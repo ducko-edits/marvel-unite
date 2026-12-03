@@ -12,6 +12,6 @@ For your convenience, multiple versions have been prepared so that the subtitle 
 
 Grab the release that matches the video format you downloaded, and simply add them in the same folder.
 
-> | _Language_ | _Author_ |
-> | :---: | :---: |
-> | » [**French**](https://github.com/ducko-edits/marvel-unite-subtitles/releases/tag/French) « | Akato |
+| _Language_ | _Author_ |
+| :---: | :---: |
+| » [**French**](https://github.com/ducko-edits/marvel-unite-subtitles/releases/tag/French) « | Akato |
